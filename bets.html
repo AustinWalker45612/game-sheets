@@ -50,13 +50,13 @@ tr.ex td{opacity:.55}.bc{border-top:1px solid var(--line);padding:11px 2px}.bc:f
 .msg{font-size:14px;margin-top:8px;min-height:1em}
 .hint{font-size:13px;color:var(--muted);margin-top:3px}
 @media(max-width:520px){form{grid-template-columns:1fr 1fr}td,th{padding:6px 4px}table{font-size:14px}}
-</style></head><body>
+</style><style id="nav-compact">@media(max-width:520px){.strip-in .home-btn{padding:8px 9px}.strip-in .wk{padding:8px 9px}#wk-sel{font-size:17px}}</style></head><body>
 <div class="strip"><div class="wrap strip-in">
 <a class="home-btn" href="index.html" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5.5h4V20"/></svg><span>Home</span></a>
-<a class="home-btn bets-btn on" href="bets.html" aria-label="Bets"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Bets</span></a>
-<div class="wk"><select aria-label="Page" id="wk-sel"><option value="0">Home</option><option value="b" selected>Bets</option><option value="11">Week 11</option><option value="12">Week 12</option></select><span>Pick a page</span></div>
+<a class="home-btn bets-btn on" href="bets.html" aria-label="Bets"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="m7 15 4-5 3 3 5-7"/></svg><span>Bets</span></a><a class="home-btn bets-btn" href="paper.html" aria-label="Paper money"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9v.01M18 15v.01"/></svg><span>Paper</span></a>
+<div class="wk"><select aria-label="Page" id="wk-sel"><option value="0">Home</option><option value="b" selected>Bets</option><option value="p">Paper (all)</option><option value="11">Week 11</option><option value="12">Week 12</option></select><span>Pick a page</span></div>
 </div></div>
-<script>(function(){var s=document.getElementById("wk-sel"),m={"0":"index.html","b":"bets.html","11":"week11.html","12":"week12.html"};s.addEventListener("change",function(){location.href=m[s.value]||"index.html";});})();</script>
+<script>(function(){var s=document.getElementById("wk-sel"),m={"0":"index.html","b":"bets.html","p":"paper.html","11":"week11.html","12":"week12.html"};s.addEventListener("change",function(){location.href=m[s.value]||"index.html";});})();</script>
 <main>
 <section class="card hero"><h1>Bet tracker</h1><p>Log the bets you actually place and watch your real money move. Everything you enter stays in this browser on this device. It is never sent anywhere and never added to the public site.</p></section>
 
